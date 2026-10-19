@@ -6,7 +6,7 @@ int main(){
 	
 	while(i <= 10){
 		if(i % 2 != 0){
-			printf("Hi");
+			i++;
 			continue;
 		}
 		printf("3 x %d = %d",i,i*3);
